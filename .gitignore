@@ -1,0 +1,28 @@
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.env
+
+# Logs
+logs/
+*.log
+
+# Backups
+backups/
+
+# Build files
+build/
+dist/
+*.exe
+*.spec
+
+# Database files (keep private data out)
+*.db
+
+# Temporary files
+*.tmp
+.DS_Store
